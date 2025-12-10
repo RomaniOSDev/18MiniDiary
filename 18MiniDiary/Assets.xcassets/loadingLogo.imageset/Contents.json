@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "logo---minidiary-is-a-beautiful-and-minimalist-per.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

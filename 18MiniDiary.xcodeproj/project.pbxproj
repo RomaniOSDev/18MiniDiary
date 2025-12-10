@@ -1,0 +1,561 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		740268392EE9FCBB00C52DFF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7402682E2EE9FCBB00C52DFF /* Assets.xcassets */; };
+		7402683B2EE9FCBB00C52DFF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 740268322EE9FCBB00C52DFF /* LaunchScreen.storyboard */; };
+		7402683C2EE9FCBB00C52DFF /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 740268342EE9FCBB00C52DFF /* Main.storyboard */; };
+		7402683D2EE9FCBB00C52DFF /* CheckLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740268172EE9FCBB00C52DFF /* CheckLink.swift */; };
+		7402683E2EE9FCBB00C52DFF /* InternetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740268182EE9FCBB00C52DFF /* InternetViewController.swift */; };
+		7402683F2EE9FCBB00C52DFF /* LoaderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740268192EE9FCBB00C52DFF /* LoaderViewController.swift */; };
+		740268402EE9FCBB00C52DFF /* CoreDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7402681B2EE9FCBB00C52DFF /* CoreDataManager.swift */; };
+		740268412EE9FCBB00C52DFF /* MiniDiary.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 7402681C2EE9FCBB00C52DFF /* MiniDiary.xcdatamodeld */; };
+		740268422EE9FCBB00C52DFF /* ThemeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7402681E2EE9FCBB00C52DFF /* ThemeManager.swift */; };
+		740268432EE9FCBB00C52DFF /* DiaryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740268202EE9FCBB00C52DFF /* DiaryViewModel.swift */; };
+		740268442EE9FCBB00C52DFF /* AllEntriesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740268222EE9FCBB00C52DFF /* AllEntriesView.swift */; };
+		740268452EE9FCBB00C52DFF /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740268232EE9FCBB00C52DFF /* CalendarView.swift */; };
+		740268462EE9FCBB00C52DFF /* DatePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740268242EE9FCBB00C52DFF /* DatePickerView.swift */; };
+		740268472EE9FCBB00C52DFF /* EditEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740268252EE9FCBB00C52DFF /* EditEntryView.swift */; };
+		740268482EE9FCBB00C52DFF /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740268262EE9FCBB00C52DFF /* MainTabView.swift */; };
+		740268492EE9FCBB00C52DFF /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740268272EE9FCBB00C52DFF /* OnboardingView.swift */; };
+		7402684A2EE9FCBB00C52DFF /* PrivacyPolicyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740268282EE9FCBB00C52DFF /* PrivacyPolicyView.swift */; };
+		7402684B2EE9FCBB00C52DFF /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740268292EE9FCBB00C52DFF /* SettingsView.swift */; };
+		7402684C2EE9FCBB00C52DFF /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7402682A2EE9FCBB00C52DFF /* StatsView.swift */; };
+		7402684D2EE9FCBB00C52DFF /* WriteEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7402682B2EE9FCBB00C52DFF /* WriteEntryView.swift */; };
+		7402684E2EE9FCBB00C52DFF /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7402682D2EE9FCBB00C52DFF /* AppDelegate.swift */; };
+		7402684F2EE9FCBB00C52DFF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7402682F2EE9FCBB00C52DFF /* ContentView.swift */; };
+		740268502EE9FCBB00C52DFF /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740268352EE9FCBB00C52DFF /* SceneDelegate.swift */; };
+		740268512EE9FCBB00C52DFF /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 740268362EE9FCBB00C52DFF /* ViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		469F8D5DDB2E1B2AB2C193D9 /* Pods-18MiniDiary.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-18MiniDiary.debug.xcconfig"; path = "Target Support Files/Pods-18MiniDiary/Pods-18MiniDiary.debug.xcconfig"; sourceTree = "<group>"; };
+		6B023375D82F42768A593DD3 /* Pods_18MiniDiary.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_18MiniDiary.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		740268172EE9FCBB00C52DFF /* CheckLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckLink.swift; sourceTree = "<group>"; };
+		740268182EE9FCBB00C52DFF /* InternetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InternetViewController.swift; sourceTree = "<group>"; };
+		740268192EE9FCBB00C52DFF /* LoaderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoaderViewController.swift; sourceTree = "<group>"; };
+		7402681B2EE9FCBB00C52DFF /* CoreDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataManager.swift; sourceTree = "<group>"; };
+		7402681E2EE9FCBB00C52DFF /* ThemeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeManager.swift; sourceTree = "<group>"; };
+		740268202EE9FCBB00C52DFF /* DiaryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiaryViewModel.swift; sourceTree = "<group>"; };
+		740268222EE9FCBB00C52DFF /* AllEntriesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllEntriesView.swift; sourceTree = "<group>"; };
+		740268232EE9FCBB00C52DFF /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		740268242EE9FCBB00C52DFF /* DatePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatePickerView.swift; sourceTree = "<group>"; };
+		740268252EE9FCBB00C52DFF /* EditEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditEntryView.swift; sourceTree = "<group>"; };
+		740268262EE9FCBB00C52DFF /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		740268272EE9FCBB00C52DFF /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		740268282EE9FCBB00C52DFF /* PrivacyPolicyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyPolicyView.swift; sourceTree = "<group>"; };
+		740268292EE9FCBB00C52DFF /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		7402682A2EE9FCBB00C52DFF /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		7402682B2EE9FCBB00C52DFF /* WriteEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WriteEntryView.swift; sourceTree = "<group>"; };
+		7402682D2EE9FCBB00C52DFF /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		7402682E2EE9FCBB00C52DFF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7402682F2EE9FCBB00C52DFF /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		740268302EE9FCBB00C52DFF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		740268312EE9FCBB00C52DFF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		740268332EE9FCBB00C52DFF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		740268352EE9FCBB00C52DFF /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		740268362EE9FCBB00C52DFF /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		740268382EE9FCBB00C52DFF /* MiniDiary.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = MiniDiary.xcdatamodel; sourceTree = "<group>"; };
+		7429638E2EE8144800F1D88E /* 18MiniDiary.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 18MiniDiary.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE5875A4E6C61E402D93A23A /* Pods-18MiniDiary.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-18MiniDiary.release.xcconfig"; path = "Target Support Files/Pods-18MiniDiary/Pods-18MiniDiary.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7429638B2EE8144800F1D88E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		710E58CF9329A01C41A438BF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				6B023375D82F42768A593DD3 /* Pods_18MiniDiary.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		736E181340EA8948B8695B04 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				469F8D5DDB2E1B2AB2C193D9 /* Pods-18MiniDiary.debug.xcconfig */,
+				DE5875A4E6C61E402D93A23A /* Pods-18MiniDiary.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		7402681A2EE9FCBB00C52DFF /* LoadingView */ = {
+			isa = PBXGroup;
+			children = (
+				740268172EE9FCBB00C52DFF /* CheckLink.swift */,
+				740268182EE9FCBB00C52DFF /* InternetViewController.swift */,
+				740268192EE9FCBB00C52DFF /* LoaderViewController.swift */,
+			);
+			path = LoadingView;
+			sourceTree = "<group>";
+		};
+		7402681D2EE9FCBB00C52DFF /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				7402681B2EE9FCBB00C52DFF /* CoreDataManager.swift */,
+				7402681C2EE9FCBB00C52DFF /* MiniDiary.xcdatamodeld */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		7402681F2EE9FCBB00C52DFF /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				7402681E2EE9FCBB00C52DFF /* ThemeManager.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		740268212EE9FCBB00C52DFF /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				740268202EE9FCBB00C52DFF /* DiaryViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		7402682C2EE9FCBB00C52DFF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				740268222EE9FCBB00C52DFF /* AllEntriesView.swift */,
+				740268232EE9FCBB00C52DFF /* CalendarView.swift */,
+				740268242EE9FCBB00C52DFF /* DatePickerView.swift */,
+				740268252EE9FCBB00C52DFF /* EditEntryView.swift */,
+				740268262EE9FCBB00C52DFF /* MainTabView.swift */,
+				740268272EE9FCBB00C52DFF /* OnboardingView.swift */,
+				740268282EE9FCBB00C52DFF /* PrivacyPolicyView.swift */,
+				740268292EE9FCBB00C52DFF /* SettingsView.swift */,
+				7402682A2EE9FCBB00C52DFF /* StatsView.swift */,
+				7402682B2EE9FCBB00C52DFF /* WriteEntryView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		740268372EE9FCBB00C52DFF /* 18MiniDiary */ = {
+			isa = PBXGroup;
+			children = (
+				7402681A2EE9FCBB00C52DFF /* LoadingView */,
+				7402681D2EE9FCBB00C52DFF /* Storage */,
+				7402681F2EE9FCBB00C52DFF /* Utilities */,
+				740268212EE9FCBB00C52DFF /* ViewModels */,
+				7402682C2EE9FCBB00C52DFF /* Views */,
+				7402682D2EE9FCBB00C52DFF /* AppDelegate.swift */,
+				7402682E2EE9FCBB00C52DFF /* Assets.xcassets */,
+				7402682F2EE9FCBB00C52DFF /* ContentView.swift */,
+				740268302EE9FCBB00C52DFF /* Info.plist */,
+				740268322EE9FCBB00C52DFF /* LaunchScreen.storyboard */,
+				740268342EE9FCBB00C52DFF /* Main.storyboard */,
+				740268352EE9FCBB00C52DFF /* SceneDelegate.swift */,
+				740268362EE9FCBB00C52DFF /* ViewController.swift */,
+			);
+			path = 18MiniDiary;
+			sourceTree = "<group>";
+		};
+		742963852EE8144800F1D88E = {
+			isa = PBXGroup;
+			children = (
+				740268372EE9FCBB00C52DFF /* 18MiniDiary */,
+				7429638F2EE8144800F1D88E /* Products */,
+				736E181340EA8948B8695B04 /* Pods */,
+				710E58CF9329A01C41A438BF /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		7429638F2EE8144800F1D88E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7429638E2EE8144800F1D88E /* 18MiniDiary.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7429638D2EE8144800F1D88E /* 18MiniDiary */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 742963A12EE8144A00F1D88E /* Build configuration list for PBXNativeTarget "18MiniDiary" */;
+			buildPhases = (
+				2875C5A22876E194082DF261 /* [CP] Check Pods Manifest.lock */,
+				7429638A2EE8144800F1D88E /* Sources */,
+				7429638B2EE8144800F1D88E /* Frameworks */,
+				7429638C2EE8144800F1D88E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = 18MiniDiary;
+			productName = 18MiniDiary;
+			productReference = 7429638E2EE8144800F1D88E /* 18MiniDiary.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		742963862EE8144800F1D88E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					7429638D2EE8144800F1D88E = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = 742963892EE8144800F1D88E /* Build configuration list for PBXProject "18MiniDiary" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 742963852EE8144800F1D88E;
+			productRefGroup = 7429638F2EE8144800F1D88E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7429638D2EE8144800F1D88E /* 18MiniDiary */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7429638C2EE8144800F1D88E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				740268392EE9FCBB00C52DFF /* Assets.xcassets in Resources */,
+				7402683B2EE9FCBB00C52DFF /* LaunchScreen.storyboard in Resources */,
+				7402683C2EE9FCBB00C52DFF /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		2875C5A22876E194082DF261 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-18MiniDiary-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7429638A2EE8144800F1D88E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7402683D2EE9FCBB00C52DFF /* CheckLink.swift in Sources */,
+				7402683E2EE9FCBB00C52DFF /* InternetViewController.swift in Sources */,
+				7402683F2EE9FCBB00C52DFF /* LoaderViewController.swift in Sources */,
+				740268402EE9FCBB00C52DFF /* CoreDataManager.swift in Sources */,
+				740268412EE9FCBB00C52DFF /* MiniDiary.xcdatamodeld in Sources */,
+				740268422EE9FCBB00C52DFF /* ThemeManager.swift in Sources */,
+				740268432EE9FCBB00C52DFF /* DiaryViewModel.swift in Sources */,
+				740268442EE9FCBB00C52DFF /* AllEntriesView.swift in Sources */,
+				740268452EE9FCBB00C52DFF /* CalendarView.swift in Sources */,
+				740268462EE9FCBB00C52DFF /* DatePickerView.swift in Sources */,
+				740268472EE9FCBB00C52DFF /* EditEntryView.swift in Sources */,
+				740268482EE9FCBB00C52DFF /* MainTabView.swift in Sources */,
+				740268492EE9FCBB00C52DFF /* OnboardingView.swift in Sources */,
+				7402684A2EE9FCBB00C52DFF /* PrivacyPolicyView.swift in Sources */,
+				7402684B2EE9FCBB00C52DFF /* SettingsView.swift in Sources */,
+				7402684C2EE9FCBB00C52DFF /* StatsView.swift in Sources */,
+				7402684D2EE9FCBB00C52DFF /* WriteEntryView.swift in Sources */,
+				7402684E2EE9FCBB00C52DFF /* AppDelegate.swift in Sources */,
+				7402684F2EE9FCBB00C52DFF /* ContentView.swift in Sources */,
+				740268502EE9FCBB00C52DFF /* SceneDelegate.swift in Sources */,
+				740268512EE9FCBB00C52DFF /* ViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		740268322EE9FCBB00C52DFF /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				740268312EE9FCBB00C52DFF /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		740268342EE9FCBB00C52DFF /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				740268332EE9FCBB00C52DFF /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		742963A22EE8144A00F1D88E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 469F8D5DDB2E1B2AB2C193D9 /* Pods-18MiniDiary.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = 18MiniDiary/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Linebee Diary";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tru.l1n3b67d3r;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		742963A32EE8144A00F1D88E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DE5875A4E6C61E402D93A23A /* Pods-18MiniDiary.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = 18MiniDiary/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Linebee Diary";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tru.l1n3b67d3r;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		742963A42EE8144A00F1D88E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		742963A52EE8144A00F1D88E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		742963892EE8144800F1D88E /* Build configuration list for PBXProject "18MiniDiary" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				742963A42EE8144A00F1D88E /* Debug */,
+				742963A52EE8144A00F1D88E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		742963A12EE8144A00F1D88E /* Build configuration list for PBXNativeTarget "18MiniDiary" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				742963A22EE8144A00F1D88E /* Debug */,
+				742963A32EE8144A00F1D88E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		7402681C2EE9FCBB00C52DFF /* MiniDiary.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				740268382EE9FCBB00C52DFF /* MiniDiary.xcdatamodel */,
+			);
+			currentVersion = 740268382EE9FCBB00C52DFF /* MiniDiary.xcdatamodel */;
+			path = MiniDiary.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 742963862EE8144800F1D88E /* Project object */;
+}
